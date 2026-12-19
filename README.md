@@ -21,11 +21,11 @@
 
 ## About Me
 
-I'm a **Software Engineer with 5+ years of experience** building mobile applications and digital products, with a strong specialization in **native iOS development using Swift, SwiftUI and UIKit**.
+I'm a **Software Engineer with 4+ years of experience** building mobile applications and digital products, with a strong specialization in **native iOS development using Swift, SwiftUI and UIKit**.
 
 My work also spans **Flutter/Dart, React/TypeScript, Node.js and AWS**, allowing me to contribute across the full product lifecycle — from architecture and APIs to authentication, geolocation, testing, CI/CD and production releases.
 
-I currently work across mobility and B2B products, combining hands-on engineering with technical ownership and close collaboration with **Product, UX/UI and business teams**. My background also includes healthcare software, Apple platform development, full-stack products and technical leadership.
+I currently build mobility products and work as a freelance full-stack developer for clients in digital media, real estate and small businesses, usually in teams of 3–7 people alongside **Product, UX/UI and business**. My background also includes healthcare software (Hapvida) and Apple platform development (Apple Developer Academy).
 
 ---
 
@@ -91,8 +91,8 @@ I currently work across mobility and B2B products, combining hands-on engineerin
 
 ## Current Work
 
-### 🚗 SelectApp Mobility / AutoPop — Software Engineer
-Working end-to-end across a mobility and assistance ecosystem with **iOS, Flutter, React, Node.js, MySQL and AWS**.
+### 🚗 SelectApp Mobility / AutoPop — Software Engineer (Contractor) · 2024–present
+Working end-to-end on **AutoPop** and **AutoPop Parceiro**, roadside-assistance apps live on the [App Store](https://apps.apple.com/br/app/autopop-simplifique/id6825055271) and [Google Play](https://play.google.com/store/apps/details?id=br.com.autopop.app), with **iOS, Flutter, React, Node.js, MySQL and AWS**.
 
 - Mobile flows with **Swift, SwiftUI, UIKit and Flutter/Dart**
 - Maps and geolocation with **MapKit and CoreLocation**
@@ -101,14 +101,14 @@ Working end-to-end across a mobility and assistance ecosystem with **iOS, Flutte
 - Production releases with **feature flags, smoke checks, canary rollout and rollback**
 - Cross-stack troubleshooting across frontend, backend, workers, data and AWS infrastructure
 
-### 🧩 ThiFi — Manager & Full-Stack Developer
-Technical leadership and hands-on development across digital products, including **IMOB** and **OneMedia**.
+### 🧩 Freelance Full-Stack Developer (via ThiFi) · 2023–present
+Web and mobile products for clients, including **OneMedia**, **Escala IMOB**, **Rent4Moms** and institutional websites. Tech lead on projects with teams of 3–7 people.
 
 - Full-stack architecture with **React/Next.js, TypeScript, Node.js and Firebase**
 - AWS authentication and infrastructure with **Cognito, CloudFormation and AWS CLI**
 - Build, typecheck, automated tests and smoke-test validation
 - API integrations, payments, dashboards and operational workflows
-- Coordination between engineering, design, product and business
+- Websites and landing pages for clinics, professionals and small businesses (React/Next.js, SEO, Vercel)
 
 <details>
   <summary><b>Previous experience</b></summary>
@@ -118,7 +118,7 @@ Technical leadership and hands-on development across digital products, including
 **Hapvida Saúde — iOS Developer (Contractor)** · 2022–2023  
 Built and evolved iOS healthcare features, including digital prescription flows, REST API integrations, state management, error handling, accessibility and Apple HIG compliance.
 
-**Apple Developer Academy / UCB — iOS Developer** · 2021–2022  
+**Apple Developer Academy / UCB — Apple Platforms Developer (training program)** · 2021–2022  
 Developed iOS and watchOS products from discovery to delivery using Swift, SwiftUI, UIKit, HealthKit, Core Data, MapKit, GameKit, Xcode Cloud and DocC.
 
 </details>
@@ -129,13 +129,18 @@ Developed iOS and watchOS products from discovery to delivery using Swift, Swift
 
 | Project | Focus | Stack |
 |---|---|---|
-| **AutoPop / SelectApp** | Mobility & assistance ecosystem | iOS, Flutter, React, Node.js, MySQL, AWS |
+| **AutoPop / SelectApp** | Roadside-assistance apps (customer + partner), live on both stores | iOS, Flutter, React, Node.js, MySQL, AWS |
+| **[Rent4Moms](https://github.com/DouglasiOSDeveloper/Rent4Moms)** | Baby-gear rental platform: storefront + full admin (quotes, inventory, delivery, cleaning, maintenance) | React, TypeScript, Vite, Vitest |
+| **[SwiftConcurrencyPlaybook](https://github.com/DouglasiOSDeveloper/SwiftConcurrencyPlaybook)** | async/await vs Combine, side by side | Swift, SwiftUI, SPM, XCTest, Swift Testing |
+| **[StretchQuest](https://github.com/DouglasiOSDeveloper/AppleDeveloperAcademy_StretchQuest)** | Gamified stretching app with a testable Core module | UIKit, Coordinators, MVVM, Core Data, GameKit |
+| **[ProdCast](https://github.com/DouglasiOSDeveloper/AppleDeveloperAcademy_Prodcast)** | Podcast planning app with teleprompter | SwiftUI, Core Data, XCTest, GitHub Actions |
 | **IMOB** | Full-stack platform with AWS authentication and infrastructure | React, TypeScript, Node.js, Cognito, CloudFormation |
 | **OneMedia** | Modular digital platform and operational workflows | Next.js, React, Firebase, APIs |
 | **[Genika](https://github.com/DouglasiOSDeveloper/AppleDeveloperAcademy_Genika)** | iOS/watchOS habit & health visualization | SwiftUI, HealthKit, Core Data, CloudKit |
 | **[Dizcarta](https://github.com/DouglasiOSDeveloper/AppleDeveloperAcademy_Dizcarta)** | Cooperative card game | SwiftUI, Core Data, Xcode Cloud, DocC |
 | **[WWDC22 Swift Student Challenge](https://github.com/DouglasiOSDeveloper/wwdc-project)** | Interactive learning experience | Swift, Xcode Playgrounds |
-| **[ISS Tracker](https://github.com/DouglasiOSDeveloper/AppleDeveloperAcademy_ISSTracker)** | Real-time ISS tracking | Swift, CoreLocation, MapKit |
+| **[ISS Tracker](https://github.com/DouglasiOSDeveloper/AppleDeveloperAcademy_ISSTracker)** | Real-time ISS position and orbit on a map | UIKit, MapKit, REST |
+| **[Infinite Runner](https://github.com/DouglasiOSDeveloper/AppleDeveloperAcademy_InfiniteRunner)** | Endless runner game with leaderboards | SpriteKit, GameKit |
 | **[White Label Platform](https://github.com/AgenciaThifi/wl_salao_barbearia)** | Scheduling, catalog & e-commerce | Next.js, Firebase, Mercado Pago |
 | **[FalaUBS](https://github.com/DouglasiOSDeveloper/falaUBS)** | Primary healthcare web application | Django, geolocation, scheduling |
 
