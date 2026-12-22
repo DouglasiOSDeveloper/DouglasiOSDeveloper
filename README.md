@@ -14,7 +14,7 @@
   <img src="https://komarev.com/ghpvc/?username=DouglasiOSDeveloper&style=flat&color=0aa7ff" alt="Profile views"/>
   <a href="mailto:figueiroadouglas@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-figueiroadouglas%40gmail.com-0aa7ff?logo=gmail&logoColor=white"></a>
   <a href="https://portfolio-mocha-five-s11funmkri.vercel.app/en"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Visit-111111?logo=vercel&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/douglas-figueiroa-1ba2541bb/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/douglasfigueiroa/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white"></a>
 </p>
 
 ---
@@ -186,7 +186,7 @@ Developed iOS and watchOS products from discovery to delivery using Swift, Swift
 <p align="center">
   <a href="mailto:figueiroadouglas@gmail.com"><img src="https://img.shields.io/badge/Email-0aa7ff?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://portfolio-mocha-five-s11funmkri.vercel.app/en"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/douglas-figueiroa-1ba2541bb/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/douglasfigueiroa/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://github.com/DouglasiOSDeveloper"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 </p>
 
